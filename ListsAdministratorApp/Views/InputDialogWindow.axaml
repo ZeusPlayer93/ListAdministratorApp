@@ -1,0 +1,50 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="ListsAdministratorApp.Views.InputDialogWindow"
+        Width="520"
+        Height="260"
+        MinWidth="520"
+        MinHeight="260"
+        CanResize="False"
+        SystemDecorations="BorderOnly"
+        WindowStartupLocation="CenterOwner"
+        Background="{StaticResource AppSurfaceBrush}">
+
+    <Border Margin="18"
+            Padding="20"
+            Background="{StaticResource AppSurfaceBrush}"
+            BorderBrush="{StaticResource AppBorderBrush}"
+            BorderThickness="1"
+            CornerRadius="22">
+        <Grid RowDefinitions="Auto,Auto,Auto" RowSpacing="16">
+            <StackPanel Spacing="8">
+                <TextBlock x:Name="TitleBlock"
+                           FontSize="22"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource AppTextBrush}" />
+                <TextBlock x:Name="MessageBlock"
+                           Classes="Muted"
+                           TextWrapping="Wrap" />
+            </StackPanel>
+
+            <TextBox x:Name="InputBox"
+                     Grid.Row="1"
+                     Background="{StaticResource AppSurfaceAltBrush}"
+                     BorderBrush="{StaticResource AppBorderBrush}"
+                     CornerRadius="14"
+                     Padding="12"
+                     Foreground="{StaticResource AppTextBrush}" />
+
+            <StackPanel Grid.Row="2"
+                        Orientation="Horizontal"
+                        HorizontalAlignment="Right"
+                        Spacing="10">
+                <Button Click="CancelClicked"
+                        Content="Cancelar" />
+                <Button Classes="Primary"
+                        Click="OkClicked"
+                        Content="Aceptar" />
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>
